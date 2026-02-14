@@ -1,0 +1,17 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/**/*.pyc
+backend/.env
+backend/clinic.db
+
+# Android / IntelliJ
+android/.gradle/
+android/local.properties
+android/.idea/
+android/**/build/
+android/*.iml
+
+# OS
+.DS_Store
+Thumbs.db
